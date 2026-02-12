@@ -39,13 +39,7 @@ Decentralized execution
 
 ## Architecture
 
-Frontend (HTML/CSS + React structure)
-⬇
-Node + Express Backend
-⬇
-MongoDB (Expense & Fundraiser Data)
-⬇
-Algorand Smart Contracts (PyTeal)
+Frontend (HTML/CSS + React structure) -> Node + Express Backend -> MongoDB (Expense & Fundraiser Data) -> Algorand Smart Contracts (PyTeal)
 
 ## Implemented Features
 1. Expense Split System
